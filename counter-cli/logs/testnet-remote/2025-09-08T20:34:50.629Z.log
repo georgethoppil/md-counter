@@ -1,0 +1,13 @@
+{"level":30,"time":1757363710364,"pid":50114,"hostname":"webisofts-MBP","msg":"File path for save file not found, building wallet from scratch"}
+{"level":30,"time":1757363710490,"pid":50114,"hostname":"webisofts-MBP","msg":"Your wallet seed is: 2f48cb8c785a66cde47d1abe736bde853e007227ce234e497199bddd358aa908"}
+{"level":30,"time":1757363710491,"pid":50114,"hostname":"webisofts-MBP","msg":"Your wallet address is: mn_shield-addr_test1ffj9mnwd2x5wsjjf6wgljx9qfwzdaaasnn2uy55e9w3l8yh597usxq8rfgevagtye05j40ve2nkf2caz0w2nqmrs4v9wx8e30lagc4tuyqt9mhwh"}
+{"level":30,"time":1757363710491,"pid":50114,"hostname":"webisofts-MBP","msg":"Your wallet balance is: 0"}
+{"level":30,"time":1757363710492,"pid":50114,"hostname":"webisofts-MBP","msg":"Waiting to receive tokens..."}
+{"level":30,"time":1757363710495,"pid":50114,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 0, transactions=0"}
+{"level":30,"time":1757363720618,"pid":50114,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 6586, transactions=104"}
+{"level":30,"time":1757363732438,"pid":50114,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 0, transactions=121"}
+{"level":30,"time":1757363732440,"pid":50114,"hostname":"webisofts-MBP","msg":"Your wallet balance is: 19047303"}
+{"level":30,"time":1757363737493,"pid":50114,"hostname":"webisofts-MBP","msg":"Joined contract at address: 0200fd2dc6ea718523e64659b661e6965346437f771a3fc2f213d24fbfb9bfb9bfff"}
+{"level":30,"time":1757363738546,"pid":50114,"hostname":"webisofts-MBP","msg":"Incrementing..."}
+{"level":30,"time":1757363774712,"pid":50114,"hostname":"webisofts-MBP","msg":"Transaction 000000009af04b1dbd0a5c617ed3fc897151785dad20607a1c4e3818e74a6a7df2d8d372 added in block 1623612"}
+{"level":30,"time":1757377230420,"pid":50114,"hostname":"webisofts-MBP","msg":"Exiting..."}

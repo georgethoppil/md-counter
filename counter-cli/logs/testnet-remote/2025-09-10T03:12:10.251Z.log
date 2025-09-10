@@ -1,0 +1,22 @@
+{"level":30,"time":1757473937001,"pid":74650,"hostname":"webisofts-MBP","msg":"File path for save file not found, building wallet from scratch"}
+{"level":30,"time":1757473937124,"pid":74650,"hostname":"webisofts-MBP","msg":"Your wallet seed is: 88b66bbd8677a73ab46f333f66d39d2c1c712c200c307c8889afd442f7752abc"}
+{"level":30,"time":1757473937124,"pid":74650,"hostname":"webisofts-MBP","msg":"Your wallet address is: mn_shield-addr_test1vdlcqpa7d9d39whrw6gqcsumfs6ny3ews2h2jdnq07z8syfadz6sxqrh2mqcu2j8vlatfjd06s77zdkj98up8sk7kweedayhevuaq36jvgmwe8lf"}
+{"level":30,"time":1757473937125,"pid":74650,"hostname":"webisofts-MBP","msg":"Your wallet balance is: 0"}
+{"level":30,"time":1757473937125,"pid":74650,"hostname":"webisofts-MBP","msg":"Waiting to receive tokens..."}
+{"level":30,"time":1757473937129,"pid":74650,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 0, transactions=0"}
+{"level":30,"time":1757473947302,"pid":74650,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 22504, transactions=113"}
+{"level":30,"time":1757473958787,"pid":74650,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 0, transactions=175"}
+{"level":30,"time":1757473958788,"pid":74650,"hostname":"webisofts-MBP","msg":"Your wallet balance is: 28399260"}
+{"level":30,"time":1757473979145,"pid":74650,"hostname":"webisofts-MBP","msg":"Deploying counter contract..."}
+{"level":30,"time":1757474013053,"pid":74650,"hostname":"webisofts-MBP","msg":"Deployed contract at address: 020066ca33d2dae3916cd6021b907e567e58345ce7c6c4d1cfd581460009e2f7f5d0"}
+{"level":30,"time":1757474016415,"pid":74650,"hostname":"webisofts-MBP","msg":"Incrementing..."}
+{"level":30,"time":1757474048675,"pid":74650,"hostname":"webisofts-MBP","msg":"Transaction 00000000e96ea58821b928ee30bfa7de9e403d3be0fee8ea25064b59e88c18e8701adb32 added in block 1641327"}
+{"level":30,"time":1757474050732,"pid":74650,"hostname":"webisofts-MBP","msg":"Checking contract ledger state..."}
+{"level":30,"time":1757474050846,"pid":74650,"hostname":"webisofts-MBP","msg":"Ledger state: 1"}
+{"level":30,"time":1757474050847,"pid":74650,"hostname":"webisofts-MBP","msg":"Current counter value: 1"}
+{"level":30,"time":1757474052489,"pid":74650,"hostname":"webisofts-MBP","msg":"Incrementing..."}
+{"level":30,"time":1757474084679,"pid":74650,"hostname":"webisofts-MBP","msg":"Transaction 000000007e6f50b6f675f66490014499d4595b6a3b7ea8803304a9af29587749cd18039f added in block 1641333"}
+{"level":30,"time":1757474087814,"pid":74650,"hostname":"webisofts-MBP","msg":"Checking contract ledger state..."}
+{"level":30,"time":1757474087919,"pid":74650,"hostname":"webisofts-MBP","msg":"Ledger state: 2"}
+{"level":30,"time":1757474087919,"pid":74650,"hostname":"webisofts-MBP","msg":"Current counter value: 2"}
+{"level":30,"time":1757474091012,"pid":74650,"hostname":"webisofts-MBP","msg":"Exiting..."}

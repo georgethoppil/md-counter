@@ -1,0 +1,20 @@
+{"level":30,"time":1757265398072,"pid":53871,"hostname":"webisofts-MBP","msg":"File path for save file not found, building wallet from scratch"}
+{"level":30,"time":1757265398194,"pid":53871,"hostname":"webisofts-MBP","msg":"Your wallet seed is: 2f48cb8c785a66cde47d1abe736bde853e007227ce234e497199bddd358aa908"}
+{"level":30,"time":1757265398195,"pid":53871,"hostname":"webisofts-MBP","msg":"Your wallet address is: mn_shield-addr_test1ffj9mnwd2x5wsjjf6wgljx9qfwzdaaasnn2uy55e9w3l8yh597usxq8rfgevagtye05j40ve2nkf2caz0w2nqmrs4v9wx8e30lagc4tuyqt9mhwh"}
+{"level":30,"time":1757265398195,"pid":53871,"hostname":"webisofts-MBP","msg":"Your wallet balance is: 0"}
+{"level":30,"time":1757265398196,"pid":53871,"hostname":"webisofts-MBP","msg":"Waiting to receive tokens..."}
+{"level":30,"time":1757265398199,"pid":53871,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 0, transactions=0"}
+{"level":30,"time":1757265408251,"pid":53871,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 17407, transactions=97"}
+{"level":30,"time":1757265420008,"pid":53871,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 0, transactions=112"}
+{"level":30,"time":1757265420011,"pid":53871,"hostname":"webisofts-MBP","msg":"Your wallet balance is: 677810"}
+{"level":30,"time":1757265430722,"pid":53871,"hostname":"webisofts-MBP","msg":"Joined contract at address: 0200cc2f4e37bb554c344c04aff7ad746d8df129a4985d3908b509712b4cd721f163"}
+{"level":30,"time":1757265450038,"pid":53871,"hostname":"webisofts-MBP","msg":"Incrementing..."}
+{"level":30,"time":1757265489037,"pid":53871,"hostname":"webisofts-MBP","msg":"Transaction 00000000bf8f390357d16d9ea7f4ee71a87469c56299a836797684953e76b1f4e9c13992 added in block 1607772"}
+{"level":30,"time":1757271250496,"pid":53871,"hostname":"webisofts-MBP","msg":"Incrementing..."}
+{"level":30,"time":1757271284737,"pid":53871,"hostname":"webisofts-MBP","msg":"Transaction 0000000083b2cbd71803fa51a93c7df8daec949580942e87b8c1078467c87ecf4e84fbc9 added in block 1608706"}
+{"level":30,"time":1757271548476,"pid":53871,"hostname":"webisofts-MBP","msg":"Incrementing..."}
+{"level":30,"time":1757271578756,"pid":53871,"hostname":"webisofts-MBP","msg":"Transaction 00000000281311187292c513f6b61c6aaadfd19d206deb71a5f86a448f6e1c5c64290f07 added in block 1608755"}
+{"level":30,"time":1757278462558,"pid":53871,"hostname":"webisofts-MBP","msg":"Incrementing..."}
+{"level":30,"time":1757278497139,"pid":53871,"hostname":"webisofts-MBP","msg":"Transaction 0000000055d867fe35a270ea592f735fa98528272814a6ac09142bdb54adcd64637e1032 added in block 1609867"}
+{"level":50,"time":1757352664674,"pid":53871,"hostname":"webisofts-MBP","msg":"Found error 'Aborted with Ctrl+C'"}
+{"level":30,"time":1757352664695,"pid":53871,"hostname":"webisofts-MBP","msg":"Exiting..."}

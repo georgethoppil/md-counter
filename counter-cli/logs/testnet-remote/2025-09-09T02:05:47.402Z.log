@@ -1,0 +1,15 @@
+{"level":30,"time":1757383566902,"pid":74970,"hostname":"webisofts-MBP","msg":"File path for save file not found, building wallet from scratch"}
+{"level":30,"time":1757383567021,"pid":74970,"hostname":"webisofts-MBP","msg":"Your wallet seed is: 2f48cb8c785a66cde47d1abe736bde853e007227ce234e497199bddd358aa908"}
+{"level":30,"time":1757383567022,"pid":74970,"hostname":"webisofts-MBP","msg":"Your wallet address is: mn_shield-addr_test1ffj9mnwd2x5wsjjf6wgljx9qfwzdaaasnn2uy55e9w3l8yh597usxq8rfgevagtye05j40ve2nkf2caz0w2nqmrs4v9wx8e30lagc4tuyqt9mhwh"}
+{"level":30,"time":1757383567023,"pid":74970,"hostname":"webisofts-MBP","msg":"Your wallet balance is: 0"}
+{"level":30,"time":1757383567023,"pid":74970,"hostname":"webisofts-MBP","msg":"Waiting to receive tokens..."}
+{"level":30,"time":1757383567027,"pid":74970,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 0, transactions=0"}
+{"level":30,"time":1757383577144,"pid":74970,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 6080, transactions=108"}
+{"level":30,"time":1757383589309,"pid":74970,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 0, transactions=124"}
+{"level":30,"time":1757383589317,"pid":74970,"hostname":"webisofts-MBP","msg":"Your wallet balance is: 18386418"}
+{"level":30,"time":1757383596282,"pid":74970,"hostname":"webisofts-MBP","msg":"Deploying counter contract..."}
+{"level":30,"time":1757383629927,"pid":74970,"hostname":"webisofts-MBP","msg":"Deployed contract at address: 02007d222c363d2dcb0201faba721bf7f58872d9243ad66d5158595b7ca25b09d370"}
+{"level":30,"time":1757383687945,"pid":74970,"hostname":"webisofts-MBP","msg":"Incrementing..."}
+{"level":30,"time":1757383718225,"pid":74970,"hostname":"webisofts-MBP","msg":"Transaction 0000000016f82b7f8616593be19fc6960ad6d0019a1f8115283c1d2a2e9220d481a9e45e added in block 1626805"}
+{"level":50,"time":1757431371464,"pid":74970,"hostname":"webisofts-MBP","msg":"Found error 'Aborted with Ctrl+C'"}
+{"level":30,"time":1757431371478,"pid":74970,"hostname":"webisofts-MBP","msg":"Exiting..."}

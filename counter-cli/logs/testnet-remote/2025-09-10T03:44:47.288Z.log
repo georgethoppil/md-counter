@@ -1,0 +1,15 @@
+{"level":30,"time":1757475894155,"pid":80745,"hostname":"webisofts-MBP","msg":"File path for save file not found, building wallet from scratch"}
+{"level":30,"time":1757475894273,"pid":80745,"hostname":"webisofts-MBP","msg":"Your wallet seed is: 88b66bbd8677a73ab46f333f66d39d2c1c712c200c307c8889afd442f7752abc"}
+{"level":30,"time":1757475894274,"pid":80745,"hostname":"webisofts-MBP","msg":"Your wallet address is: mn_shield-addr_test1vdlcqpa7d9d39whrw6gqcsumfs6ny3ews2h2jdnq07z8syfadz6sxqrh2mqcu2j8vlatfjd06s77zdkj98up8sk7kweedayhevuaq36jvgmwe8lf"}
+{"level":30,"time":1757475894274,"pid":80745,"hostname":"webisofts-MBP","msg":"Your wallet balance is: 0"}
+{"level":30,"time":1757475894275,"pid":80745,"hostname":"webisofts-MBP","msg":"Waiting to receive tokens..."}
+{"level":30,"time":1757475894278,"pid":80745,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 0, transactions=0"}
+{"level":30,"time":1757475904363,"pid":80745,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 26824, transactions=99"}
+{"level":30,"time":1757475916152,"pid":80745,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 0, transactions=178"}
+{"level":30,"time":1757475916153,"pid":80745,"hostname":"webisofts-MBP","msg":"Your wallet balance is: 27735994"}
+{"level":30,"time":1757475920536,"pid":80745,"hostname":"webisofts-MBP","msg":"Joined contract at address: 020066ca33d2dae3916cd6021b907e567e58345ce7c6c4d1cfd581460009e2f7f5d0"}
+{"level":30,"time":1757475929078,"pid":80745,"hostname":"webisofts-MBP","msg":"Checking contract ledger state..."}
+{"level":30,"time":1757475929500,"pid":80745,"hostname":"webisofts-MBP","msg":"Ledger state: 2"}
+{"level":30,"time":1757475929501,"pid":80745,"hostname":"webisofts-MBP","msg":"Ledger state: [object Object]"}
+{"level":30,"time":1757475929501,"pid":80745,"hostname":"webisofts-MBP","msg":"Current counter value: 2"}
+{"level":30,"time":1757475947373,"pid":80745,"hostname":"webisofts-MBP","msg":"Exiting..."}

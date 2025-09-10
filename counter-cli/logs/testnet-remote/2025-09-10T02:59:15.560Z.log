@@ -1,0 +1,15 @@
+{"level":30,"time":1757473162676,"pid":72012,"hostname":"webisofts-MBP","msg":"File path for save file not found, building wallet from scratch"}
+{"level":30,"time":1757473162808,"pid":72012,"hostname":"webisofts-MBP","msg":"Your wallet seed is: 2f48cb8c785a66cde47d1abe736bde853e007227ce234e497199bddd358aa908"}
+{"level":30,"time":1757473162808,"pid":72012,"hostname":"webisofts-MBP","msg":"Your wallet address is: mn_shield-addr_test1ffj9mnwd2x5wsjjf6wgljx9qfwzdaaasnn2uy55e9w3l8yh597usxq8rfgevagtye05j40ve2nkf2caz0w2nqmrs4v9wx8e30lagc4tuyqt9mhwh"}
+{"level":30,"time":1757473162809,"pid":72012,"hostname":"webisofts-MBP","msg":"Your wallet balance is: 0"}
+{"level":30,"time":1757473162809,"pid":72012,"hostname":"webisofts-MBP","msg":"Waiting to receive tokens..."}
+{"level":30,"time":1757473162813,"pid":72012,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 0, transactions=0"}
+{"level":30,"time":1757473172917,"pid":72012,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 18395, transactions=94"}
+{"level":30,"time":1757473184616,"pid":72012,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 0, transactions=130"}
+{"level":30,"time":1757473184618,"pid":72012,"hostname":"webisofts-MBP","msg":"Your wallet balance is: 16852398"}
+{"level":30,"time":1757473187908,"pid":72012,"hostname":"webisofts-MBP","msg":"Joined contract at address: 020020140a25f2aa5e760e1351a3d0166ea43ee050fa30ecb9f4114a711e72805828"}
+{"level":30,"time":1757473189013,"pid":72012,"hostname":"webisofts-MBP","msg":"Incrementing..."}
+{"level":30,"time":1757473226670,"pid":72012,"hostname":"webisofts-MBP","msg":"Transaction 00000000b314745e7694e6e5489c129d9f7f38ff63bb10415c2dc98fb40dd1817c4966d9 added in block 1641191"}
+{"level":30,"time":1757473359827,"pid":72012,"hostname":"webisofts-MBP","msg":"Incrementing..."}
+{"level":30,"time":1757473394155,"pid":72012,"hostname":"webisofts-MBP","msg":"Transaction 000000005cdced43a3ad594177c94fbad0ba9cd5268c46732cf29bee10485250c6c34d3c added in block 1641218"}
+{"level":30,"time":1757473404330,"pid":72012,"hostname":"webisofts-MBP","msg":"Exiting..."}

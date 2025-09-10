@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "file": "index.cjs",
+  "sourceRoot": "../../../../",
+  "sources": ["src/counter.compact"],
+  "names": [],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;EAeA;;;;;;;;;;MAeA,AAAA,SAIC;;;;;;;;;;;;;;;;;;;;;;OAAA;;;GACA;EApBD;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;IAKA;;;;;;;;;uDAA6B;;;;;;;GAe5B;EALD,AAAA,YAIC;UAHC,KAAK;IAAL;;;;;;;;;;2EAAA,KAAK;;;;sDAAA;;GAGN;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;IAdD;qCAAA;;;;;;;;;;;wFAA6B;KAAA;;;;;;;;;;;;;;"
+}

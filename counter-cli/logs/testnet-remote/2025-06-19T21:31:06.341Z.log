@@ -1,0 +1,15 @@
+{"level":30,"time":1750368677453,"pid":71372,"hostname":"webisofts-MBP","msg":"File path for save file not found, building wallet from scratch"}
+{"level":30,"time":1750368677562,"pid":71372,"hostname":"webisofts-MBP","msg":"Your wallet seed is: 2f48cb8c785a66cde47d1abe736bde853e007227ce234e497199bddd358aa908"}
+{"level":30,"time":1750368677563,"pid":71372,"hostname":"webisofts-MBP","msg":"Your wallet address is: mn_shield-addr_test1ffj9mnwd2x5wsjjf6wgljx9qfwzdaaasnn2uy55e9w3l8yh597usxq8rfgevagtye05j40ve2nkf2caz0w2nqmrs4v9wx8e30lagc4tuyqt9mhwh"}
+{"level":30,"time":1750368677563,"pid":71372,"hostname":"webisofts-MBP","msg":"Your wallet balance is: 0"}
+{"level":30,"time":1750368677564,"pid":71372,"hostname":"webisofts-MBP","msg":"Waiting to receive tokens..."}
+{"level":30,"time":1750368677568,"pid":71372,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 0, transactions=0"}
+{"level":30,"time":1750368690165,"pid":71372,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 0, transactions=2"}
+{"level":30,"time":1750368690166,"pid":71372,"hostname":"webisofts-MBP","msg":"Your wallet balance is: 10001000"}
+{"level":30,"time":1750368692435,"pid":71372,"hostname":"webisofts-MBP","msg":"Deploying counter contract..."}
+{"level":30,"time":1750368728350,"pid":71372,"hostname":"webisofts-MBP","msg":"Deployed contract at address: 0200508ec59b107c6c435e2696389e459aa2b8f7c369fbc4f8860483c34664885936"}
+{"level":30,"time":1750368737368,"pid":71372,"hostname":"webisofts-MBP","msg":"Incrementing..."}
+{"level":30,"time":1750368763401,"pid":71372,"hostname":"webisofts-MBP","msg":"Transaction 000000009587933352ff98123853684e76a2e6cfe372633610ecb64de6f76b86a18b3a58 added in block 494873"}
+{"level":30,"time":1750368777754,"pid":71372,"hostname":"webisofts-MBP","msg":"Checking contract ledger state..."}
+{"level":30,"time":1750368778114,"pid":71372,"hostname":"webisofts-MBP","msg":"Ledger state: 1"}
+{"level":30,"time":1750368778115,"pid":71372,"hostname":"webisofts-MBP","msg":"Current counter value: 1"}

@@ -1,0 +1,17 @@
+{"level":30,"time":1757216674690,"pid":14572,"hostname":"webisofts-MBP","msg":"File path for save file not found, building wallet from scratch"}
+{"level":30,"time":1757216674812,"pid":14572,"hostname":"webisofts-MBP","msg":"Your wallet seed is: 2f48cb8c785a66cde47d1abe736bde853e007227ce234e497199bddd358aa908"}
+{"level":30,"time":1757216674813,"pid":14572,"hostname":"webisofts-MBP","msg":"Your wallet address is: mn_shield-addr_test1ffj9mnwd2x5wsjjf6wgljx9qfwzdaaasnn2uy55e9w3l8yh597usxq8rfgevagtye05j40ve2nkf2caz0w2nqmrs4v9wx8e30lagc4tuyqt9mhwh"}
+{"level":30,"time":1757216674813,"pid":14572,"hostname":"webisofts-MBP","msg":"Your wallet balance is: 0"}
+{"level":30,"time":1757216674813,"pid":14572,"hostname":"webisofts-MBP","msg":"Waiting to receive tokens..."}
+{"level":30,"time":1757216674817,"pid":14572,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 0, transactions=0"}
+{"level":30,"time":1757216684880,"pid":14572,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 0, transactions=110"}
+{"level":30,"time":1757216684909,"pid":14572,"hostname":"webisofts-MBP","msg":"Your wallet balance is: 1124541"}
+{"level":30,"time":1757216688733,"pid":14572,"hostname":"webisofts-MBP","msg":"Deploying counter contract..."}
+{"level":30,"time":1757216728040,"pid":14572,"hostname":"webisofts-MBP","msg":"Deployed contract at address: 0200cc2f4e37bb554c344c04aff7ad746d8df129a4985d3908b509712b4cd721f163"}
+{"level":30,"time":1757216732892,"pid":14572,"hostname":"webisofts-MBP","msg":"Incrementing..."}
+{"level":30,"time":1757216763599,"pid":14572,"hostname":"webisofts-MBP","msg":"Transaction 0000000080aecbe255104e163dca20f8d7340ade3ae049ee5c8655c7f6778a15724a391d added in block 1599896"}
+{"level":30,"time":1757216770941,"pid":14572,"hostname":"webisofts-MBP","msg":"Checking contract ledger state..."}
+{"level":30,"time":1757216771490,"pid":14572,"hostname":"webisofts-MBP","msg":"Ledger state: 1"}
+{"level":30,"time":1757216771490,"pid":14572,"hostname":"webisofts-MBP","msg":"Current counter value: 1"}
+{"level":50,"time":1757265371121,"pid":14572,"hostname":"webisofts-MBP","msg":"Found error 'Aborted with Ctrl+C'"}
+{"level":30,"time":1757265371134,"pid":14572,"hostname":"webisofts-MBP","msg":"Exiting..."}
