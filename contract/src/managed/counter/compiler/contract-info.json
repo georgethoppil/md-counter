@@ -13,6 +13,24 @@
     }
   ],
   "witnesses": [
+    {
+      "name": "get_order_input",
+      "arguments": [
+      ],
+      "result type": {
+        "type-name": "Struct",
+        "name": "Order",
+        "elements": [
+          {
+            "name": "order_id",
+            "type": {
+              "type-name": "Opaque",
+              "tsType": "string"
+            }
+          }
+        ]
+      }
+    }
   ],
   "contracts": [
   ]

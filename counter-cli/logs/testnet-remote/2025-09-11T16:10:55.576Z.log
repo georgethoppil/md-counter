@@ -1,0 +1,12 @@
+{"level":30,"time":1757607065963,"pid":95950,"hostname":"webisofts-MBP","msg":"File path for save file not found, building wallet from scratch"}
+{"level":30,"time":1757607066094,"pid":95950,"hostname":"webisofts-MBP","msg":"Your wallet seed is: 2f48cb8c785a66cde47d1abe736bde853e007227ce234e497199bddd358aa908"}
+{"level":30,"time":1757607066095,"pid":95950,"hostname":"webisofts-MBP","msg":"Your wallet address is: mn_shield-addr_test1ffj9mnwd2x5wsjjf6wgljx9qfwzdaaasnn2uy55e9w3l8yh597usxq8rfgevagtye05j40ve2nkf2caz0w2nqmrs4v9wx8e30lagc4tuyqt9mhwh"}
+{"level":30,"time":1757607066096,"pid":95950,"hostname":"webisofts-MBP","msg":"Your wallet balance is: 0"}
+{"level":30,"time":1757607066096,"pid":95950,"hostname":"webisofts-MBP","msg":"Waiting to receive tokens..."}
+{"level":30,"time":1757607066100,"pid":95950,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 0, transactions=0"}
+{"level":30,"time":1757607076345,"pid":95950,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 1098, transactions=112"}
+{"level":30,"time":1757607087673,"pid":95950,"hostname":"webisofts-MBP","msg":"Waiting for funds. Backend lag: 0, wallet lag: 0, transactions=137"}
+{"level":30,"time":1757607087674,"pid":95950,"hostname":"webisofts-MBP","msg":"Your wallet balance is: 15047718"}
+{"level":30,"time":1757607089571,"pid":95950,"hostname":"webisofts-MBP","msg":"Deploying counter contract..."}
+{"level":30,"time":1757607128620,"pid":95950,"hostname":"webisofts-MBP","msg":"Deployed contract at address: 02000346fc3130149dea55f5e0bfea7cf4e31eb85e2eb9fc7d20fae1c78612a7755a"}
+{"level":30,"time":1757607155705,"pid":95950,"hostname":"webisofts-MBP","msg":"Exiting..."}

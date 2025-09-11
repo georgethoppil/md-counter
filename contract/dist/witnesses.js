@@ -1,14 +1,10 @@
-// export interface Order {
-//   order_id: bigint;
-// }
-// export const witnesses = {
-//   get_order_input: ({ privateState }: WitnessContext<Ledger, CounterPrivateState>): [CounterPrivateState, Order] => {
-//     const order : Order =  { order_id: 10n};
-//       return [
-//       privateState,
-//       order
-//     ];
-//   }
-// };
-export const witnesses = {};
+export const witnesses = {
+    get_order_input: ({ privateState }) => {
+        const order = { order_id: "abc" };
+        return [
+            privateState,
+            order
+        ];
+    }
+};
 //# sourceMappingURL=witnesses.js.map
