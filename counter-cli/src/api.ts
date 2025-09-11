@@ -16,7 +16,7 @@
 /* eslint-disable @typescript-eslint/no-unsafe-assignment */
 /* eslint-disable @typescript-eslint/no-unsafe-member-access */
 import { type ContractAddress } from '@midnight-ntwrk/compact-runtime';
-import {  type CounterPrivateState, witnesses, Contract, ledger } from '@darkpool/contract';
+import {  type CounterPrivateState, witnesses, Contract, ledger, Order } from '@darkpool/contract';
 import { type CoinInfo, nativeToken, Transaction, type TransactionId } from '@midnight-ntwrk/ledger';
 import { deployContract, findDeployedContract } from '@midnight-ntwrk/midnight-js-contracts';
 import { httpClientProofProvider } from '@midnight-ntwrk/midnight-js-http-client-proof-provider';
@@ -59,18 +59,13 @@ globalThis.WebSocket = WebSocket;
 export const getCounterLedgerState = async (
   providers: CounterProviders,
   contractAddress: ContractAddress,
-): Promise<bigint | null> => {
+): Promise<Map<string, Order> | null> => {
   assertIsContractAddress(contractAddress);
-  logger.info('Checking contract ledger state...');
   const state = await providers.publicDataProvider
     .queryContractState(contractAddress)
-    .then((contractState) => (contractState != null ? ledger(contractState.data).round : null));
-
-    // const state2 = await providers.publicDataProvider
-    // .queryContractState(contractAddress)
-    // .then((contractState) => (contractState != null ? ledger(contractState.data).orders : null));
-  logger.info(`Ledger state: ${state}`);
-  // logger.info(`Ledger state: ${state2}`);
+    .then((contractState) =>
+      contractState != null ? new Map(ledger(contractState.data).orders) : null,
+    );
   return state;
 };
 
@@ -114,15 +109,15 @@ export const increment = async (counterContract: DeployedCounterContract): Promi
 export const displayCounterValue = async (
   providers: CounterProviders,
   counterContract: DeployedCounterContract,
-): Promise<{ counterValue: bigint | null; contractAddress: string }> => {
+): Promise<{ orders: Map<string, Order> | null; contractAddress: string }> => {
   const contractAddress = counterContract.deployTxData.public.contractAddress;
-  const counterValue = await getCounterLedgerState(providers, contractAddress);
-  if (counterValue === null) {
+  const orders = await getCounterLedgerState(providers, contractAddress);
+  if (orders === null) {
     logger.info(`There is no counter contract deployed at ${contractAddress}.`);
   } else {
-    logger.info(`Current counter value: ${Number(counterValue)}`);
+    logger.info(`Current orders count: ${orders.size}`);
   }
-  return { contractAddress, counterValue };
+  return { contractAddress, orders };
 };
 
 export const createWalletAndMidnightProvider = async (wallet: Wallet): Promise<WalletProvider & MidnightProvider> => {

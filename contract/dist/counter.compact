@@ -18,18 +18,19 @@ pragma language_version 0.17;
 import CompactStandardLibrary;
 
 // public state
-export ledger round: Counter;
-// export ledger orders: Set<Order>;
-// export ledger orders: Map<Opaque<"string">, Order>; 
 
-// struct Order {
-  // order_id: Uint<32>,  
-// }
+export ledger orders: Map<Opaque<"string">, Order>; 
 
-// witness get_order_input(): Order;
+struct Order {
+  order_id: Opaque<'string'>,  
+}
+
+witness get_order_input(): Order;
 
 export circuit increment(): [] {
-  round.increment(1);
-  // const order = disclose(get_order_input());  
-  // orders.insert(order);  
+  const order = disclose(get_order_input());  
+  const orderData = Order {
+        order_id: order.order_id,
+    };
+  orders.insert(order.order_id, orderData);    
 }

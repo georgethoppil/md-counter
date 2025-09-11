@@ -1,5 +1,5 @@
 import { type ContractAddress } from '@midnight-ntwrk/compact-runtime';
-import { type CounterPrivateState } from '@darkpool/contract';
+import { type CounterPrivateState, Order } from '@darkpool/contract';
 import { NodeZkConfigProvider } from '@midnight-ntwrk/midnight-js-node-zk-config-provider';
 import { type FinalizedTxData, type MidnightProvider, type WalletProvider } from '@midnight-ntwrk/midnight-js-types';
 import { type Resource } from '@midnight-ntwrk/wallet';
@@ -8,13 +8,13 @@ import { type Logger } from 'pino';
 import { type CounterContract, type CounterProviders, type DeployedCounterContract } from './common-types';
 import { type Config } from './config';
 import * as fs from 'node:fs';
-export declare const getCounterLedgerState: (providers: CounterProviders, contractAddress: ContractAddress) => Promise<bigint | null>;
+export declare const getCounterLedgerState: (providers: CounterProviders, contractAddress: ContractAddress) => Promise<Map<string, Order> | null>;
 export declare const counterContractInstance: CounterContract;
 export declare const joinContract: (providers: CounterProviders, contractAddress: string) => Promise<DeployedCounterContract>;
 export declare const deploy: (providers: CounterProviders, privateState: CounterPrivateState) => Promise<DeployedCounterContract>;
 export declare const increment: (counterContract: DeployedCounterContract) => Promise<FinalizedTxData>;
 export declare const displayCounterValue: (providers: CounterProviders, counterContract: DeployedCounterContract) => Promise<{
-    counterValue: bigint | null;
+    orders: Map<string, Order> | null;
     contractAddress: string;
 }>;
 export declare const createWalletAndMidnightProvider: (wallet: Wallet) => Promise<WalletProvider & MidnightProvider>;

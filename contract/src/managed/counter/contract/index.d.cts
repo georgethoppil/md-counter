@@ -1,6 +1,8 @@
 import type * as __compactRuntime from '@midnight-ntwrk/compact-runtime';
 
 export type Witnesses<T> = {
+  get_order_input(context: __compactRuntime.WitnessContext<Ledger, T>): [T, { order_id: string
+                                                                            }];
 }
 
 export type ImpureCircuits<T> = {
@@ -15,7 +17,13 @@ export type Circuits<T> = {
 }
 
 export type Ledger = {
-  readonly round: bigint;
+  orders: {
+    isEmpty(): boolean;
+    size(): bigint;
+    member(key_0: string): boolean;
+    lookup(key_0: string): { order_id: string };
+    [Symbol.iterator](): Iterator<[string, { order_id: string }]>
+  };
 }
 
 export type ContractReferenceLocations = any;

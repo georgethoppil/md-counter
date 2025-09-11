@@ -37,15 +37,9 @@ let logger;
 globalThis.WebSocket = WebSocket;
 export const getCounterLedgerState = async (providers, contractAddress) => {
     assertIsContractAddress(contractAddress);
-    logger.info('Checking contract ledger state...');
     const state = await providers.publicDataProvider
         .queryContractState(contractAddress)
-        .then((contractState) => (contractState != null ? ledger(contractState.data).round : null));
-    // const state2 = await providers.publicDataProvider
-    // .queryContractState(contractAddress)
-    // .then((contractState) => (contractState != null ? ledger(contractState.data).orders : null));
-    logger.info(`Ledger state: ${state}`);
-    // logger.info(`Ledger state: ${state2}`);
+        .then((contractState) => contractState != null ? new Map(ledger(contractState.data).orders) : null);
     return state;
 };
 export const counterContractInstance = new Contract(witnesses);
@@ -77,14 +71,14 @@ export const increment = async (counterContract) => {
 };
 export const displayCounterValue = async (providers, counterContract) => {
     const contractAddress = counterContract.deployTxData.public.contractAddress;
-    const counterValue = await getCounterLedgerState(providers, contractAddress);
-    if (counterValue === null) {
+    const orders = await getCounterLedgerState(providers, contractAddress);
+    if (orders === null) {
         logger.info(`There is no counter contract deployed at ${contractAddress}.`);
     }
     else {
-        logger.info(`Current counter value: ${Number(counterValue)}`);
+        logger.info(`Current orders count: ${orders.size}`);
     }
-    return { contractAddress, counterValue };
+    return { contractAddress, orders };
 };
 export const createWalletAndMidnightProvider = async (wallet) => {
     const state = await Rx.firstValueFrom(wallet.state());
